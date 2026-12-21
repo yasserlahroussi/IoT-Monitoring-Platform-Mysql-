@@ -8,7 +8,7 @@ d.etat,
 l.adresse
 from Devices d
 join location l on d.id_location = l.id_location
-where l.nom = 'usine casablanca'
+where l.nom = 'usine casablanca';
 
 #challeng2
 select 
