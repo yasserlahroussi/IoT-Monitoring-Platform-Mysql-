@@ -49,7 +49,7 @@ s.type as sensors_type,
 avg(m.valeur) as moyenne 
 from Sensors s  
 join Measurements m on m.id_sensors = s.id_sensors 
-group by s.nom, s.type;
+group by s.id_sensors;
 
 #challenge6
 select
@@ -88,7 +88,7 @@ select
 l.nom as lieu, l.adresse ,count(d.id_location) 
 from location l 
 join Devices d on d.id_location = l.id_location
-group by l.nom,l.adresse
+group by l.id_location
 order by count(d.id_location) DESC
 limit 1;
 
